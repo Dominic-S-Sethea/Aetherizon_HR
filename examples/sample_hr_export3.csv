@@ -1,0 +1,6 @@
+OrderID,CustomerID,CustomerName,CustomerEmail,OrderDate,ShippingAddress,BillingAddress,TotalAmount,PaymentMethod,Product1ID,Product1Name,Product1Category,Product1Price,Product1Quantity,Product2ID,Product2Name,Product2Category,Product2Price,Product2Quantity,Product3ID,Product3Name,Product3Category,Product3Price,Product3Quantity
+1001,CUST001,Alice Smith,alice.smith@example.com,2024-10-20,"123 Main St, Anytown, USA","123 Main St, Anytown, USA",150.75,Credit Card,PROD001,Laptop,Electronics,1200.00,1,PROD010,Mouse,Electronics,25.75,1,,,,,
+1002,CUST002,Bob Johnson,bob.j@example.com,2024-10-19,"456 Oak Ave, Otherville, USA","456 Oak Ave, Otherville, USA",49.99,PayPal,PROD005,T-Shirt,Apparel,24.99,2,,,,,
+1003,CUST001,Alice Smith,alice.smith@example.com,2024-10-18,"123 Main St, Anytown, USA","123 Main St, Anytown, USA",89.99,Credit Card,PROD003,Headphones,Electronics,89.99,1,,,,,
+1004,CUST003,Charlie Brown,charlie.b@example.com,2024-10-17,"789 Pine Ln, Somewhere, USA","789 Pine Ln, Somewhere, USA",350.00,Bank Transfer,PROD002,Smartphone,Electronics,300.00,1,PROD007,Screen Protector,Accessories,50.00,1,,,,,
+1005,CUST004,Diana Prince,diana.p@example.com,2024-10-16,"101 Elm Rd, Metropolis, USA","101 Elm Rd, Metropolis, USA",75.50,Credit Card,PROD009,Coffee Maker,Home Goods,75.50,1,,,,,

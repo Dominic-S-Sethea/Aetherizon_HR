@@ -1,0 +1,10 @@
+---
+# Aetherizon HR Configuration: Settings and Thresholds
+# Standalone application settings for business rules and parameters.
+
+turnover_alert_threshold: 0.20
+critical_turnover_threshold: 0.30
+salary_outlier_multiplier: 2.0
+long_tenure_years: 5
+high_impact_salary_percentile: 0.75
+recent_hire_window_days: 30

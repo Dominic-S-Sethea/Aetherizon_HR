@@ -1,0 +1,42 @@
+"Emp ID","Start Date","Dept.","Job Title","Annual Pay","End Date"
+
+E001,2020-05-15,Engineering,Senior Software Engineer,120000,
+
+E002,03/22/2019,Marketing,Marketing Manager,95000,
+
+E003,44867,HR,HR Specialist,70000,
+
+E004,2023-01-10,Sales,Account Executive,80000,
+
+E005,11/05/2022,Engineering,DevOps Engineer,110000,
+
+E006,44774,Sales,Sales Director,130000,
+
+E007,2021-08-18,Marketing,Content Creator,65000,
+
+E008,02/29/2020,Engineering,Software Engineer,90000,
+
+E009,45112,HR,HR Director,140000,
+
+E010,2024-03-01,Sales,Account Executive,75000,
+
+E011,07/14/2018,Engineering,Principal Engineer,160000,
+
+E012,44927,Marketing,Marketing Analyst,72000,
+
+E013,2022-12-05,Sales,Account Executive,78000,
+
+E014,09/20/2023,Engineering,Junior Developer,68000,
+
+E015,44832,HR,Recruiter,82000,
+
+E016,2023-11-10,Sales,Account Executive,78000,2024-05-15
+
+E017,01/15/2020,Sales,Account Executive,78000,2024-01-20
+
+E018,45001,Sales,Account Executive,78000,2024-06-01
+
+E019,2021-04-01,Marketing,Marketing Coordinator,60000,
+
+E020,12/01/2022,Engineering,Security Engineer,125000,
+

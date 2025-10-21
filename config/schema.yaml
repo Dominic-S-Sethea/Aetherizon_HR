@@ -1,0 +1,10 @@
+---
+# Aetherizon HR Configuration: Canonical Schema
+# Defines the expected structure for HR cleaned data.
+
+employee_id: str
+hire_date: datetime
+termination_date: datetime
+department: str
+job_title: str
+salary: float
